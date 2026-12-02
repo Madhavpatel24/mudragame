@@ -69,7 +69,7 @@ export default function ChallengeLanding() {
           <Button onClick={start}>{failed ? "Try again" : "Take the challenge"}</Button>
         )}
         {failed && (
-          <p role="alert" className="flex items-start gap-2 rounded-2xl border border-rose-300/70 bg-rose-50 px-4 py-3 text-sm text-rose-900">
+          <p role="alert" className="flex items-start gap-2 rounded-2xl border border-rose-400/50 bg-rose-950/60 px-4 py-3 text-sm text-rose-300">
             <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden /> The model for this mode isn&apos;t available right now. Try again in a moment.
           </p>
         )}

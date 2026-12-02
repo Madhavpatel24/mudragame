@@ -11,24 +11,24 @@
 
 :root {
   /* MudraNet Palette: cream, brown, saffron/gold, terracotta */
-  --background: #fff8e1; /* Cream base */
-  --foreground: #4a2c00; /* Brown text */
+  --background: #0e0a07; /* near-black warm */
+  --foreground: #f3e6d0; /* soft cream text */
   --primary: #f4a300; /* Saffron/Gold */
   --accent: #e66a00; /* Terracotta Orange */
-  --muted: #f5e6d3; /* Soft warm beige for cards */
+  --muted: #241a13; /* raised dark surface */
 
-  --card: var(--muted);
+  --card: #1a120d;
   --card-foreground: var(--foreground);
   --popover: var(--muted);
   --popover-foreground: var(--foreground);
   --secondary: var(--muted);
   --secondary-foreground: var(--foreground);
-  --muted-foreground: #6b4c2d; /* warm mid-brown */
+  --muted-foreground: #b6a38c; /* warm grey */
   --accent-foreground: #fff8e1; /* cream on accent */
   --destructive: #b3362f;
   --destructive-foreground: #fff7f5;
-  --border: #e8d4b8; /* warm border */
-  --input: #f5e6d3;
+  --border: #34271c; /* subtle border */
+  --input: #241a13;
   --ring: #f4a300;
   --primary-foreground: #ffffff; /* white for hero headings */
   --footer: #3d2817; /* deep warm brown */

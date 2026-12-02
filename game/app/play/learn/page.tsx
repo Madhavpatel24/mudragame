@@ -106,7 +106,7 @@ export default function Learn() {
               )}
             >
               {x.name}
-              {mx.ready && <Check className={cn("h-3.5 w-3.5", !current && "text-emerald-700")} aria-label="learned" />}
+              {mx.ready && <Check className={cn("h-3.5 w-3.5", !current && "text-emerald-400")} aria-label="learned" />}
             </button>
           )
         })}
@@ -142,7 +142,7 @@ export default function Learn() {
         <p aria-live="polite" className="mt-2 flex min-h-5 items-center text-sm">
           {flash ? (
             <span className="inline-flex items-center gap-2">
-              <Check className="h-4 w-4 text-emerald-700" aria-hidden /> Held. Score {flash.score}
+              <Check className="h-4 w-4 text-emerald-400" aria-hidden /> Held. Score {flash.score}
               <Stars n={flash.stars} />
             </span>
           ) : (

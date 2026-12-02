@@ -112,7 +112,7 @@ export default function Charades() {
             <MudraPhoto mudra={round.mudra} className="aspect-[4/3]" />
             <div className="space-y-4">
               <p className="inline-flex items-center gap-2 text-lg">
-                {last.passed ? <Check className="h-5 w-5 text-emerald-700" aria-hidden /> : <X className="h-5 w-5 text-rose-700" aria-hidden />}
+                {last.passed ? <Check className="h-5 w-5 text-emerald-400" aria-hidden /> : <X className="h-5 w-5 text-rose-300" aria-hidden />}
                 {last.passed ? "Well done" : "Not this time"} <Stars n={last.stars} />
               </p>
               <h2 className="font-serif text-4xl">{round.mudra.name}</h2>

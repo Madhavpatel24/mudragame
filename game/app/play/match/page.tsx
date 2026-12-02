@@ -125,7 +125,7 @@ export default function Match() {
                 className={cn(
                   "grid aspect-[4/3] w-full place-items-center overflow-hidden rounded-2xl border p-2 text-center transition",
                   open ? "border-accent/60 bg-card" : "border-border bg-muted hover:border-accent/50",
-                  matched.has(c.id) && "border-emerald-600/60"
+                  matched.has(c.id) && "border-emerald-500/60"
                 )}
               >
                 {!open ? (

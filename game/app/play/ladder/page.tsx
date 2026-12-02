@@ -151,7 +151,7 @@ export default function LadderPage() {
             {view.items.map((m, i) => (
               <li key={m.id} className="flex items-center justify-between px-4 py-3 text-sm">
                 <span className="inline-flex items-center gap-2">
-                  {view.results[i]?.passed ? <Check className="h-4 w-4 text-emerald-700" aria-label="made" /> : <X className="h-4 w-4 text-rose-700" aria-label="missed" />}
+                  {view.results[i]?.passed ? <Check className="h-4 w-4 text-emerald-400" aria-label="made" /> : <X className="h-4 w-4 text-rose-300" aria-label="missed" />}
                   {m.name}
                 </span>
                 <span className="text-muted-foreground">{view.results[i]?.score ?? 0}</span>
@@ -209,7 +209,7 @@ function Feedback({ mudra, result, last, onNext }: { mudra: Mudra; result: Round
       <MudraPhoto mudra={mudra} className="aspect-[4/3]" />
       <div className="space-y-4">
         <p className="inline-flex items-center gap-2 text-lg">
-          {result.passed ? <Check className="h-5 w-5 text-emerald-700" aria-hidden /> : <X className="h-5 w-5 text-rose-700" aria-hidden />}
+          {result.passed ? <Check className="h-5 w-5 text-emerald-400" aria-hidden /> : <X className="h-5 w-5 text-rose-300" aria-hidden />}
           {result.passed ? "Made it" : "Not this time"} <Stars n={result.stars} />
         </p>
         <h2 className="font-serif text-4xl">{mudra.name}</h2>

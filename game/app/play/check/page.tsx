@@ -139,7 +139,7 @@ export default function PlayScreen() {
               <input type="file" accept="image/*" className="sr-only" onChange={(e) => void onPhoto(e.target.files?.[0])} />
             </label>
           </div>
-          {cameraError && <p role="alert" className="mt-4 text-sm text-rose-800">{cameraError}</p>}
+          {cameraError && <p role="alert" className="mt-4 text-sm text-rose-300">{cameraError}</p>}
         </section>
 
         <section aria-live="polite" className="rounded-3xl border border-border bg-card/70 p-6 md:col-span-2">
@@ -148,7 +148,7 @@ export default function PlayScreen() {
             <p className="text-muted-foreground">Nothing yet. Start the camera or try a photo.</p>
           ) : (
             <>
-              <p className={cn("mb-4 text-sm", enough ? "text-emerald-800" : "text-amber-800")}>
+              <p className={cn("mb-4 text-sm", enough ? "text-emerald-400" : "text-amber-300")}>
                 {hands === null
                   ? "Hands seen: unknown"
                   : enough
@@ -177,7 +177,7 @@ export default function PlayScreen() {
               <p className="mt-5 text-xs text-muted-foreground">Last reading took {reading.ms} ms.</p>
             </>
           )}
-          {note && <p role="alert" className="mt-3 text-sm text-rose-800">{note}</p>}
+          {note && <p role="alert" className="mt-3 text-sm text-rose-300">{note}</p>}
         </section>
       </div>
     </main>

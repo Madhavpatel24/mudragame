@@ -55,9 +55,9 @@ export function CameraPanel({
           </Button>
         )}
         {aside}
-        {hint && <span role="status" className="text-sm text-amber-800">{hint}</span>}
+        {hint && <span role="status" className="text-sm text-amber-300">{hint}</span>}
       </div>
-      {cam.error && <p role="alert" className="mt-3 text-sm text-rose-800">{cam.error}</p>}
+      {cam.error && <p role="alert" className="mt-3 text-sm text-rose-300">{cam.error}</p>}
     </div>
   )
 }
