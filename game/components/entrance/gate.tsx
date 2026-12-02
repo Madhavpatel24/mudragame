@@ -49,12 +49,12 @@ export function Intro({ phase, onFinish }: { phase: IntroPhase; onFinish: () => 
   return (
     <AnimatePresence>
       {phase !== "done" && (
-        <motion.div key="intro" className="fixed inset-0 z-50 bg-[#0a0705]" exit={{ opacity: 0 }} transition={{ duration: 1.1, ease: "easeInOut" }}>
+        <motion.div key="intro" className="fixed inset-0 z-50 overflow-hidden bg-[#0a0705]" exit={{ opacity: 0 }} transition={{ duration: 1.1, ease: "easeInOut" }}>
           {phase === "playing" && (
             <video
               ref={video}
               src={SRC}
-              className="h-full w-full object-cover"
+              className="h-full w-full origin-top-left scale-[1.15] object-cover"
               autoPlay
               muted
               playsInline
