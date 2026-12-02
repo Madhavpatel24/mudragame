@@ -54,7 +54,7 @@ export function Intro({ phase, onFinish }: { phase: IntroPhase; onFinish: () => 
             <video
               ref={video}
               src={SRC}
-              className="h-full w-full origin-top-left scale-[1.15] object-cover"
+              className="h-full w-full scale-[1.3] object-cover"
               autoPlay
               muted
               playsInline

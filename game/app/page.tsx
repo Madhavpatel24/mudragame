@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react"
 import { useRouter } from "next/navigation"
 import { motion, useReducedMotion } from "framer-motion"
-import { AlertCircle, ArrowRight, Hand, Loader2, RotateCw } from "lucide-react"
+import { AlertCircle, ArrowRight, Loader2, RotateCw } from "lucide-react"
 import { SamyuktaServerError } from "@switcher"
 import { MODE_INFO, SAMYUKTA_URL, type ModeInfo } from "@/lib/modes"
 import { useMode } from "@/components/mode-provider"
@@ -141,17 +141,12 @@ function ModeCard({
       <div aria-hidden className="absolute inset-x-0 bottom-0 h-[52%] bg-gradient-to-t from-[#120c08] via-[#120c08]/90 to-transparent" />
 
       <div className="absolute inset-x-0 bottom-[5%] flex flex-col items-center px-[6%] text-center">
-        <h2 className="font-serif text-[clamp(1.5rem,min(4.6vw,4.8vh),2.5rem)] leading-tight">{CARD_TITLE[mode.id]}</h2>
-        <p className="mt-0.5 text-[0.65rem] uppercase tracking-[0.25em] text-accent md:text-xs">
-          {mode.title} · {mode.mudraCount} mudras
+        <h2 className="font-serif text-[clamp(1.5rem,min(4.6vw,4.8vh),2.5rem)] leading-tight">{mode.title}</h2>
+        <p className="mt-0.5 text-sm text-muted-foreground md:text-base">
+          {CARD_TITLE[mode.id]} · {mode.mudraCount} mudras
         </p>
-        <span className="mt-1.5 flex items-center gap-1 text-muted-foreground short:hidden" aria-hidden>
-          {Array.from({ length: mode.handsNeeded }, (_, i) => (
-            <Hand key={i} className={cn("h-[clamp(1.3rem,3.6vh,2rem)] w-[clamp(1.3rem,3.6vh,2rem)]", i === 1 && "-scale-x-100")} strokeWidth={1.2} />
-          ))}
-        </span>
 
-        <div className="mt-2 flex w-full items-start justify-center">
+        <div className="mt-3 flex w-full items-start justify-center">
           {loading ? (
             <div role="status" aria-live="polite" className="flex items-start gap-2 rounded-2xl border border-white/15 bg-black/50 px-3 py-1.5 text-xs">
               <Loader2 className="mt-0.5 h-4 w-4 shrink-0 animate-spin text-accent" aria-hidden />
